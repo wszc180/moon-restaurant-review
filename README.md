@@ -9,7 +9,7 @@ A one-sentence review of a restaurant on the Moon, written for make.fun's one-se
 ## Run it
 
 ```sh
-cat review.txt
+python3 main.py
 ```
 
 ---
